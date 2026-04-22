@@ -1,0 +1,5 @@
+policy_name,clean_accuracy,avg_attack_accuracy,avg_attack_rejection_rate,avg_attack_fallback_rate,overall_tradeoff_score
+SHAP_Fallback_Only,0.9991638795986622,0.8901895206243032,0.0,0.0,0.8447603121516165
+Constraints_And_SHAP_Fallback,0.9974916387959866,0.6220735785953178,0.0,1.0,0.7100334448160535
+Constraints_SHAP_And_Confidence,0.9974916387959866,0.6220735785953178,0.0,1.0,0.7100334448160535
+HardReject_Constraints_Else_Fallback,,,1.0,0.0,

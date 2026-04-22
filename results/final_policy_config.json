@@ -1,0 +1,10 @@
+{
+  "policy_name": "Constraints_SHAP_And_Confidence",
+  "use_constraints": true,
+  "use_shap": true,
+  "use_confidence": true,
+  "confidence_threshold": 0.6,
+  "hard_reject_on_constraints": false,
+  "shap_threshold": 1.32254958152771,
+  "shap_threshold_source": "clean_99pct_shap_drift"
+}

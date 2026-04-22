@@ -1,0 +1,56 @@
+{
+  "attack_name": "PGD",
+  "roc_auc": 0.794475,
+  "selected_threshold": 1.0736194849014282,
+  "fpr_at_best": 0.075,
+  "tpr_at_best": 0.75,
+  "j_statistic": 0.675,
+  "evaluation": {
+    "threshold": 1.0736194849014282,
+    "accuracy": 0.8375,
+    "precision": 0.9090909090909091,
+    "recall": 0.75,
+    "f1": 0.821917808219178,
+    "confusion_matrix": [
+      [
+        185,
+        15
+      ],
+      [
+        50,
+        150
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.7872340425531915,
+        "recall": 0.925,
+        "f1-score": 0.8505747126436781,
+        "support": 200.0
+      },
+      "1": {
+        "precision": 0.9090909090909091,
+        "recall": 0.75,
+        "f1-score": 0.821917808219178,
+        "support": 200.0
+      },
+      "accuracy": 0.8375,
+      "macro avg": {
+        "precision": 0.8481624758220503,
+        "recall": 0.8375,
+        "f1-score": 0.836246260431428,
+        "support": 400.0
+      },
+      "weighted avg": {
+        "precision": 0.8481624758220502,
+        "recall": 0.8375,
+        "f1-score": 0.836246260431428,
+        "support": 400.0
+      }
+    },
+    "clean_mean_score": 1.0028613805770874,
+    "adv_mean_score": 1.162835955619812,
+    "clean_std_score": 0.09830591827630997,
+    "adv_std_score": 0.15259653329849243
+  }
+}
